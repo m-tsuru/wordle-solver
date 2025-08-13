@@ -1,0 +1,15 @@
+{
+    // Ruff 拡張機能を有効化
+    "ruff.enable": true,
+
+    // Lint と Fix を保存時に自動実行
+    "ruff.lint.enable": true,
+
+    // 保存時にフォーマッター（= Ruff）を実行
+    "editor.formatOnSave": true,
+
+    // Python ファイルは Ruff をフォーマッターに
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    }
+}
